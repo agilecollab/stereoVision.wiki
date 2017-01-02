@@ -10,9 +10,10 @@ These are great resources to get started:
 There are a number of these cameras in the wild and there are a varients of the firmware for each. The F60 cameras I purchased run the Beike variant. 
 
 #Wifi Operation
-The camera features a wireless interface which is used for control of the camera through the mobile application. The default operation sets the interface to master mode, creating its own network to connect the mobile device. One of my goals is to change this operation to allow it to set this interface to client mode and connect to a local network. This will allow both cameras to be controlled on the same network. 
+The camera features a wireless interface which is used for control of the camera through the mobile application. The default operation sets the interface to master mode, creating its own network to connect the mobile device. One of my goals is to change this to allow the interface to use client mode and connect to a local network. This will allow both cameras to be controlled on the same network, synchronously. 
 
-#HTTP and UDP Control Protocol
+#HTTP and TCP/UDP Control Protocol
+
  
 
 
