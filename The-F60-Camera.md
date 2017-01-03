@@ -13,6 +13,10 @@ There are a number of these cameras in the wild and there are a varients of the 
 The camera features a wireless interface which is used for control of the camera through the mobile application. The default operation sets the interface to master mode, creating its own network to connect the mobile device. One of my goals is to change this to allow the interface to use client mode and connect to a local network. This will allow both cameras to be controlled on the same network, synchronously. 
 
 #HTTP and TCP/UDP Control Protocol
+After some sniffing of the network traffic between the mobile application and the camera, it appears that videos, pictures, and other files on the devices are accessible through HTTP requests. 
+Control of the camera appears to be done through a TCP connection to port 6666, this is where the initial authentication occurs and where commands and responses are sent. In addition, there also appears to be UDP packets sent to the camera from the phone, my guess is that this is a heartbeat to let the camera know it has an active connection. 
+
+
 
  
 
